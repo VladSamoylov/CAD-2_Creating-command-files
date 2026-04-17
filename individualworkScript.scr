@@ -1,0 +1,36 @@
+OSnap OFF
+LTScale 10
+LWDISPLAY 1
+Zoom Window -200,-200 200,200
+-LAyer New main,oxy,size 
+-LAyer Color 101 oxy 
+-LAyer Ltype CENTER oxy 
+-LAyer Color 150 size 
+-LAyer LWeight 0.6 main 
+-LAyer LWeight 0.3 oxy 
+-LAyer LWeight 0.3 size 
+-Style Standard "GOST type A" 0 1 15 No No
+DIMSCALE 2
+DIMTOH On
+DIMEXO 0
+-LAyer Set main 
+Circle 0,0 d 120
+Circle 0,0 80
+PLine 0,80 @170,0 @0,-40 @-150,0 
+FILLETRAD 20
+FILLET 170,60 @-20,20
+Mirror 170,60  0,0 200,0 No
+Trim mode Standard 0,60  20,40 20,-40 
+Trim mode Standard 170,60 170,-60  60,0 80,0 80<45 80<315 
+-LAyer Set oxy 
+Line -90,0 180,0 
+Line 0,90 0,-90 
+-LAyer Set size 
+Dimlinear 0,-80 170,-40 85,-100
+Dimlinear 85,40 85,-40 85,0
+Dimradius 80<135 80<135
+Dimdiameter 60<45 90<225
+Dimradius NEA 170,75 @20<80
+DIMLDRBLK Dot
+Leader 70,70 @10,20  S4
+

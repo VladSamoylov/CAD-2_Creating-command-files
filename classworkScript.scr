@@ -1,0 +1,53 @@
+OSnap OFF
+LTScale 10
+LWDISPLAY 1
+Zoom Window -50,-70 190,70
+-LAyer New main,oxy,size 
+-LAyer Color blue size 
+-LAyer Color red oxy 
+-LAyer Ltype CENTER oxy 
+-LAyer LWeight 1.0 main 
+-LAyer LWeight 0.5 oxy 
+-LAyer LWeight 0.3 size 
+-Style Standart ISOCPEUR 0 1 15 No No
+DIMSCALE 2
+DIMTOH On
+DIMEXO 0
+-LAyer Set main 
+Circle 0,0 30
+PLine 110,20 @40,0 @0,30 @-50,0 TAN 0,30 
+Mirror 110,20  0,0 100,0 No
+Arc 110,20 100,0 110,-20
+Trim mode Standard 100,50 100,-50  30,0 
+FILLETRAD 10
+FILLET 140,50 150,45
+FILLET 140,-50 150,-45
+CHAMFERA 5
+CHAMFERB 5
+Chamfer 145,20 150,25
+Chamfer 145,-20 150,-25
+Polygon 6 0,0 Circumscribed 15
+Rotate 0,15  0,0 30
+Circle 0,0 40
+Line 80,-20 80,20 
+Line 80,20 @55<191 
+Line 80,-20 @55<169 
+Trim mode Standard 0,40  end 26,10 end 26,-10 
+Trim mode Standard MID 59,16 MID 59,-16  0,40 
+-LAyer Set oxy 
+Line -40,0 110,0 
+-LAyer Set size 
+Dimradius NEA -24,18 -34,28
+Dimradius NEA 39,6 35,23
+Dimradius MID 147,47 142,43
+Dimangular MID 59,16 MID 59,-16 67,4
+Dimaligned END -15,9 END 0,-17 -36,-22
+Dimlinear 80,20 100,0 90,30
+Dimlinear 100,0 110,20 105,30
+Dimlinear 0,0 150,40 75,60
+Dimlinear 100,0 150,-40 125,-60
+Dimlinear 140,50 140,-50 180,0
+Dimlinear 145,20 145,-20 170,0
+Dimlinear 145,20 150,25 Text <>x45%%d
+147,10
+Dimtedit 145,10 130,10 
